@@ -1,73 +1,67 @@
-# Welcome to your Lovable project
+# 🚛 FleetFlow
 
-## Project info
+FleetFlow is an advanced, comprehensive fleet management companion designed to streamline operations, track vehicles, and manage drivers, trips, maintenance, and expenses. It offers powerful analytics and a robust dashboard for complete operational visibility.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## ✨ Key Features
 
-## How can I edit this code?
+- **📊 Comprehensive Dashboard**: Get a high-level overview of fleet status, recent activities, and key metrics at a glance.
+- **🚗 Vehicle Management**: Keep detailed records of all vehicles in your fleet, including status, model, and specifications.
+- **🧑‍✈️ Driver Management**: Track driver profiles, documentations, and assign them easily to vehicles or trips.
+- **🗺️ Trip Tracking**: Log and monitor trips, including start and end details, distance, and associated costs.
+- **💰 Expense Logging**: Monitor fuel, tolls, and other operational expenses associated with vehicles and drivers.
+- **🛠️ Maintenance Scheduling**: Keep your fleet in top condition with maintenance tracking and scheduling.
+- **📈 Performance Analytics**: Deep dive into data around fuel efficiency, costs, and fleet utilization.
+- **🏆 Leaderboards**: Encourage healthy competition among drivers with gamified performance leaderboards.
+- **👥 User Management**: Manage role-based access securely.
 
-There are several ways of editing your application.
+## 🛠️ Tech Stack
 
-**Use Lovable**
+- **Frontend**: React 18, TypeScript, Vite
+- **Styling**: Tailwind CSS, Shadcn UI, Framer Motion
+- **Database Backend**: Supabase
+- **Mapping**: Leaflet
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 🚀 Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
 
-**Use your preferred IDE**
+### Installation
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/chetan2835/FleetFlow.git
+   cd FleetFlow
+   ```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-Follow these steps:
+3. **Configure Environment Variables**
+   Create a `.env` file in the root directory and configure necessary environment variables based on standard setup (e.g., Supabase credentials).
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+4. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:8080](http://localhost:8080) (or the port specified in terminal) in your browser to view the application.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Building for Production
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+To pack the project for production deployment, run:
+```bash
+npm run build
 ```
 
-**Edit a file directly in GitHub**
+This will generate optimized and compiled assets into the `dist` directory.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🤝 Contributing
 
-**Use GitHub Codespaces**
+Contributions are welcome!
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 📝 License
 
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project is open source and available under the [MIT License](LICENSE).
